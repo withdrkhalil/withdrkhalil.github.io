@@ -1,40 +1,29 @@
-# Dr. Khalil ur Rehman — Website V4
+# Dr. Khalil ur Rehman — Website V5
 
-This is a bilingual static website for free GitHub Pages hosting.
+Bilingual static personal website for free GitHub Pages hosting.
 
-## IMPORTANT: preserve this exact structure
+## Exact upload layout
 
-Upload the CONTENTS of this folder to the repository root:
+- `index.html` — English homepage; upload to repository root.
+- `ur/index.html` — Urdu homepage; keep inside the `ur` folder.
+- `robots.txt` — repository root.
+- `sitemap.xml` — repository root.
 
-- `index.html` — ENGLISH homepage. This must sit directly in the repository root.
-- `ur/index.html` — URDU homepage. Keep it inside a folder named `ur`.
-- Both HTML pages contain the supplied profile photograph internally, so no separate image upload is required.
-- `robots.txt`
-- `sitemap.xml`
+Both HTML pages contain the supplied portrait embedded directly in the page. No separate image file is required.
 
-Do not upload `ur/index.html` as the repository's root `index.html`.
-Do not create two files both named `index.html` in the same folder.
-Do not upload the ZIP itself. The profile photo is embedded in both HTML pages; there is no separate image file to upload.
+## Upload on GitHub mobile
 
-## Expected repository layout
+1. Open `https://github.com/withdrkhalil/withdrkhalil.github.io`.
+2. Choose **Add file → Upload files**.
+3. Upload the package's root `index.html`, `robots.txt`, and `sitemap.xml`.
+4. Upload `ur/index.html` while preserving its `ur/` folder path. If the mobile uploader does not preserve folders, create `ur/index.html` with **Add file → Create new file** and paste the contents of the package's `ur/index.html`.
+5. Commit directly to `main`. Replace existing root files when prompted.
 
-withdrkhalil.github.io/
-├── index.html
-├── robots.txt
-├── sitemap.xml
-├── README.md
-├── assets/
-│   └── khalil-profile.webp
-└── ur/
-    └── index.html
+Do not upload the ZIP itself. Do not put the Urdu page at the repository root.
 
 ## URLs
 
-English: https://withdrkhalil.github.io/
-Urdu: https://withdrkhalil.github.io/ur/
+- English: https://withdrkhalil.github.io/
+- Urdu: https://withdrkhalil.github.io/ur/
 
-## GitHub Pages
-
-Repository Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
-
-The website uses no paid domain or hosting. Review factual descriptions and add documentary evidence, dated project records and public contact details before expanding claims.
+GitHub Pages should remain configured for `main` and `/(root)`.
