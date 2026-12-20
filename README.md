@@ -1,19 +1,17 @@
-# Dr. Khalil ur Rehman — Official Personal Website
+# Dr. Khalil ur Rehman — Personal Website (V3)
 
-Bilingual English/Urdu static website for free GitHub Pages hosting.
+Bilingual static website for free GitHub Pages hosting.
 
 ## Files
-- `index.html` — English homepage
+- `index.html` — English homepage (repository root)
 - `ur/index.html` — Urdu homepage
-- `robots.txt` — crawler access rules
-- `sitemap.xml` — English and Urdu URLs
+- `assets/khalil-profile.webp` — supplied profile photograph, optimized for the web
+- `robots.txt` and `sitemap.xml` — search-engine discovery files
 
 ## Publish
-Repository: `withdrkhalil/withdrkhalil.github.io`
-Branch: `main`; folder: `/ (root)`.
-Upload all files and folders in this package to the repository root, replacing the existing `index.html`, `README.md`, and `sitemap.xml`. Keep `robots.txt`.
+Upload the contents of this folder to the root of `withdrkhalil/withdrkhalil.github.io`, preserving the `ur/` and `assets/` folders. Replace the existing root `index.html` with this English version. Keep GitHub Pages configured for `main` and `/ (root)`.
 
-Then open Settings → Pages and confirm deployment from `main` / root.
+Public URL: https://withdrkhalil.github.io/
+Urdu URL: https://withdrkhalil.github.io/ur/
 
-## Editorial note
-Biographical and initiative descriptions reflect information supplied by the subject. Disputed matters are deliberately framed as matters for documented chronology and balanced presentation, not as adjudicated findings. Add dated sources, photographs and primary documents before publishing detailed claims.
+No paid domain or hosting is required. Review factual descriptions and add documentary evidence, dated project records, and public contact details before expanding claims.
