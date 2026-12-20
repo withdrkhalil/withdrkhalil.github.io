@@ -1,0 +1,17 @@
+UPLOAD MAP — READ BEFORE UPLOADING
+
+The portrait is embedded inside both HTML files. No assets folder is required.
+
+1) Replace the repository root index.html with THIS PACKAGE'S root index.html.
+   It is the ENGLISH homepage.
+2) Create a folder named ur and put THIS PACKAGE'S ur/index.html inside it.
+   Its path must be repository/ur/index.html.
+3) Keep robots.txt, sitemap.xml and README.md in the repository root.
+4) Do not upload the ZIP itself.
+5) Never replace the root index.html with ur/index.html.
+
+Expected:
+repository/index.html       (English homepage + embedded portrait)
+repository/ur/index.html    (Urdu homepage + embedded portrait)
+repository/robots.txt
+repository/sitemap.xml

@@ -1,17 +1,40 @@
-# Dr. Khalil ur Rehman — Personal Website (V3)
+# Dr. Khalil ur Rehman — Website V4
 
-Bilingual static website for free GitHub Pages hosting.
+This is a bilingual static website for free GitHub Pages hosting.
 
-## Files
-- `index.html` — English homepage (repository root)
-- `ur/index.html` — Urdu homepage
-- `assets/khalil-profile.webp` — supplied profile photograph, optimized for the web
-- `robots.txt` and `sitemap.xml` — search-engine discovery files
+## IMPORTANT: preserve this exact structure
 
-## Publish
-Upload the contents of this folder to the root of `withdrkhalil/withdrkhalil.github.io`, preserving the `ur/` and `assets/` folders. Replace the existing root `index.html` with this English version. Keep GitHub Pages configured for `main` and `/ (root)`.
+Upload the CONTENTS of this folder to the repository root:
 
-Public URL: https://withdrkhalil.github.io/
-Urdu URL: https://withdrkhalil.github.io/ur/
+- `index.html` — ENGLISH homepage. This must sit directly in the repository root.
+- `ur/index.html` — URDU homepage. Keep it inside a folder named `ur`.
+- Both HTML pages contain the supplied profile photograph internally, so no separate image upload is required.
+- `robots.txt`
+- `sitemap.xml`
 
-No paid domain or hosting is required. Review factual descriptions and add documentary evidence, dated project records, and public contact details before expanding claims.
+Do not upload `ur/index.html` as the repository's root `index.html`.
+Do not create two files both named `index.html` in the same folder.
+Do not upload the ZIP itself. The profile photo is embedded in both HTML pages; there is no separate image file to upload.
+
+## Expected repository layout
+
+withdrkhalil.github.io/
+├── index.html
+├── robots.txt
+├── sitemap.xml
+├── README.md
+├── assets/
+│   └── khalil-profile.webp
+└── ur/
+    └── index.html
+
+## URLs
+
+English: https://withdrkhalil.github.io/
+Urdu: https://withdrkhalil.github.io/ur/
+
+## GitHub Pages
+
+Repository Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
+
+The website uses no paid domain or hosting. Review factual descriptions and add documentary evidence, dated project records and public contact details before expanding claims.
