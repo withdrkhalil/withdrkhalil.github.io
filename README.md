@@ -1,20 +1,19 @@
-# Dr. Khalil ur Rehman — Personal Website
+# Dr. Khalil ur Rehman — Official Personal Website
 
-Static personal profile prepared for free GitHub Pages hosting.
+Bilingual English/Urdu static website for free GitHub Pages hosting.
 
-## Target address
-https://withdrkhalil.github.io/
+## Files
+- `index.html` — English homepage
+- `ur/index.html` — Urdu homepage
+- `robots.txt` — crawler access rules
+- `sitemap.xml` — English and Urdu URLs
 
-## Required GitHub setup
-1. In the GitHub account `withdrkhalil`, create a **public** repository named exactly `withdrkhalil.github.io`.
-2. Upload `index.html`, `robots.txt`, and `sitemap.xml` to the repository root.
-3. Open repository Settings → Pages.
-4. Under Build and deployment, choose Deploy from a branch; select `main` and `/ (root)`, then Save.
-5. Wait for GitHub Pages deployment, then open https://withdrkhalil.github.io/.
+## Publish
+Repository: `withdrkhalil/withdrkhalil.github.io`
+Branch: `main`; folder: `/ (root)`.
+Upload all files and folders in this package to the repository root, replacing the existing `index.html`, `README.md`, and `sitemap.xml`. Keep `robots.txt`.
 
-## Before/after publishing
-- Confirm biography, title, academic details, and public links.
-- Add a professional portrait and a public contact email if desired.
-- Submit the sitemap to Google Search Console and Bing Webmaster Tools after the site is live.
+Then open Settings → Pages and confirm deployment from `main` / root.
 
-No paid domain or hosting is required for this GitHub Pages setup on a public repository.
+## Editorial note
+Biographical and initiative descriptions reflect information supplied by the subject. Disputed matters are deliberately framed as matters for documented chronology and balanced presentation, not as adjudicated findings. Add dated sources, photographs and primary documents before publishing detailed claims.
